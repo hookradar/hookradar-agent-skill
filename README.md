@@ -1,5 +1,7 @@
 # HookRadar Creative Intelligence Skill
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hookradar-hookradar-agent-skill-fcc61e69/badge.svg)](https://www.tensorblock.co/mcp/servers/github-hookradar-hookradar-agent-skill-fcc61e69)
+
 ![HookRadar Creative Intelligence social preview](assets/social-preview.png)
 
 HookRadar Creative Intelligence is a cross-agent skill/plugin for competitive creative research.
